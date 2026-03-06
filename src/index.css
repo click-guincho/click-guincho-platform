@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand:        #f97316;
+  --color-brand-dark:   #ea6a0a;
+  --color-brand-light:  #fff7ed;
+  --color-surface:      #ffffff;
+  --color-surface-2:    #f9fafb;
+  --color-border:       #e5e7eb;
+  --color-text:         #111827;
+  --color-text-2:       #6b7280;
+  --color-success:      #16a34a;
+  --color-danger:       #dc2626;
+  --color-driver:       #2563eb;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body, #root {
+  height: 100%;
+  font-family: 'Inter', system-ui, sans-serif;
+  background: #f9fafb;
+  color: #111827;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Mobile max-width container */
+.app-shell {
+  max-width: 430px;
+  margin: 0 auto;
+  min-height: 100dvh;
+  background: white;
+  position: relative;
+  overflow: hidden;
+}
+
+@keyframes slideUp   { from{opacity:0;transform:translateY(24px)} to{opacity:1;transform:translateY(0)} }
+@keyframes fadeIn    { from{opacity:0} to{opacity:1} }
+@keyframes pulse2    { 0%,100%{opacity:1} 50%{opacity:.4} }
+@keyframes spin      { from{transform:rotate(0deg)} to{transform:rotate(360deg)} }
+@keyframes bounceIn  { 0%{transform:scale(.8);opacity:0} 60%{transform:scale(1.05)} 100%{transform:scale(1);opacity:1} }
+
+.leaflet-container { border-radius: 12px; }
